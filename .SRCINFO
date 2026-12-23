@@ -1,6 +1,6 @@
 pkgbase = keel-bin
 	pkgdesc = GC-first, 5-axis orthogonal programming language with a zero-OCaml self-hosted compiler (prebuilt binary)
-	pkgver = 1.2.0
+	pkgver = 1.2.1
 	pkgrel = 1
 	url = https://keellang.github.io
 	arch = x86_64
@@ -13,7 +13,7 @@ pkgbase = keel-bin
 	conflicts = keel
 	options = !strip
 	options = !debug
-	source = keel-1.2.0-x86_64-unknown-linux-gnu.tar.gz::https://github.com/keellang/keel/releases/download/v1.2.0/keel-1.2.0-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums = 6abf3561a06fdf6dfda5ab1ffc6552a3b63a6bcafd3a55607993edbabd9ffc40
+	source = keel-1.2.1-x86_64-unknown-linux-gnu.tar.gz::https://github.com/keellang/keel/releases/download/v1.2.1/keel-1.2.1-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums = 00af3b932e55005f2795ac7f62e5dce4160031df8e086c2923f7e024446fc4af
 
 pkgname = keel-bin
