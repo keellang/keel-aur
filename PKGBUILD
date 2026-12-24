@@ -1,6 +1,6 @@
 # Maintainer: Phil Lui <phillui37@gmail.com>
 pkgname=keel-bin
-pkgver=1.2.1
+pkgver=1.3.0
 pkgrel=1
 pkgdesc="GC-first, 5-axis orthogonal programming language with a zero-OCaml self-hosted compiler (prebuilt binary)"
 arch=('x86_64')
@@ -15,7 +15,7 @@ provides=('keel')
 conflicts=('keel')
 options=('!strip' '!debug')
 source=("keel-${pkgver}-x86_64-unknown-linux-gnu.tar.gz::https://github.com/keellang/keel/releases/download/v${pkgver}/keel-${pkgver}-x86_64-unknown-linux-gnu.tar.gz")
-sha256sums=('00af3b932e55005f2795ac7f62e5dce4160031df8e086c2923f7e024446fc4af')
+sha256sums=('eddbaff976634dfd53eb449c67ade00af591912700b467c62178b7c7e5ebc8a7')
 
 package() {
   local _root="${srcdir}/keel-${pkgver}-x86_64-unknown-linux-gnu"
